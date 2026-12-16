@@ -1,0 +1,78 @@
+{
+  "format": "roboracer-post/1",
+  "created": "2026-12-16T21:07:14.988Z",
+  "post": {
+    "slug": "autonomous-racing-using-roboracervla-obstacle-aware-pure-pur",
+    "label": "Guest post",
+    "title": "Autonomous Racing using RoboRacerVLA + Obstacle aware Pure Pursuit",
+    "date": "2026-12-16",
+    "date_display": "Dec 16, 2026",
+    "author": {
+      "name": "Samuel Chua",
+      "url": "https://samuelchua.github.io/",
+      "role": "MS Robotics Student",
+      "affiliation": "University of Pennsylvania"
+    },
+    "cover": {
+      "src": "/media/news/news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-cover.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Team 3 - ESE6150 RoboRacer",
+      "caption": "Team 3 - ESE6150 RoboRacer"
+    },
+    "body": "posts/autonomous-racing-using-roboracervla-obstacle-aware-pure-pur.md",
+    "credit": null,
+    "media": {
+      "/media/news/news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-1.webp": {
+        "kind": "image",
+        "width": 1600,
+        "height": 2133,
+        "wrap": "left",
+        "span": 0.36
+      },
+      "/media/news/news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-2.webp": {
+        "kind": "image",
+        "width": 1600,
+        "height": 2133,
+        "wrap": "right",
+        "span": 0.32
+      },
+      "youtube:1rBOxCpbVoo": {
+        "kind": "youtube",
+        "video_id": "1rBOxCpbVoo",
+        "url": "https://www.youtube.com/watch?v=1rBOxCpbVoo",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/1rBOxCpbVoo/maxresdefault.jpg"
+      }
+    }
+  },
+  "excerpt": "Project Overview",
+  "files": [
+    {
+      "name": "news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-cover.webp",
+      "bytes": 148708,
+      "width": 1600,
+      "height": 1200,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-1.webp",
+      "bytes": 316576,
+      "width": 1600,
+      "height": 2133,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-autonomous-racing-using-roboracervla-obstacle-aware-pure-pur-2.webp",
+      "bytes": 275674,
+      "width": 1600,
+      "height": 2133,
+      "type": "image/webp"
+    }
+  ],
+  "consent": {
+    "rights": true,
+    "at": "2026-12-16T21:07:14.988Z"
+  }
+}
